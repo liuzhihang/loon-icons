@@ -17,6 +17,7 @@ loon-icons/
     ├── Reddit.png    # Reddit 组
     ├── Telegram.png  # Telegram 组
     ├── YouTube.png   # YouTube 组
+    ├── WeChatDeveloper.png   # 微信公众号 API 组
     ├── HK/TW/JP/KR/SG/US.png   # 各国手动/自动组
     ├── Global.png    # 全球手动节点
     └── Final.png     # 兜底后备策略
@@ -25,7 +26,7 @@ loon-icons/
 ## 设计规范（品牌色徽章）
 
 - **版式**：512×512 透明背景，内容居中
-- **品牌图标**：ChatGPT 使用官方黑色 Monoblossom + 白色圆角方块；其他品牌使用品牌色圆角方块 + 白色字形
+- **品牌图标**：ChatGPT 使用官方黑色 Monoblossom + 白色圆角方块；微信开发者平台使用官方绿色标志 + 白色圆角方块；其他品牌使用品牌色圆角方块 + 白色字形
 - **功能图标**：蓝色 Global、紫色 Final，与品牌图标使用相同的圆角方块和光影
 - **国旗**：原色方形裁切 + 圆角描边；台湾、新加坡、美国旗帜采用左侧焦点，避免裁掉关键图案
 - **小尺寸优先**：主体占画布约 91%，针对 Loon 列表中的 32–44 px 显示尺寸优化
@@ -65,6 +66,7 @@ GitHub raw 有 CDN 缓存，替换图片后最长约 5 分钟生效；Loon 内�
 ## 当前素材来源
 
 - ChatGPT：OpenAI Developers 官方 `OpenAI-black-monoblossom.svg`
+- 微信开发者平台：官方 `logo-D-q7Vjvq.svg`（`#46CF88`，来源文件 SHA-256 `cdc2b9dce3f8419cfe80da3d53b877d60fc0a2b016eeaf1875688cd588673744`）
 - 其他品牌：simple-icons（github、x、reddit、telegram、youtube）
 - 功能：FontAwesome Free（globe→Global、shield-halved→Final）
 - 国旗：flag-icons 4:3（hk/tw/jp/kr/sg/us）
