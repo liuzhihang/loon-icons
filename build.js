@@ -17,6 +17,7 @@ const logos = [
   { out: 'YouTube.png', src: 'src/youtube.svg',           from: '#FF3B3B', to: '#E60000', scale: 0.68 },
   { out: 'WeChatDeveloper.png', src: 'src/wechat-developer.svg', from: '#FFFFFF', to: '#F0F5F2', ink: '#46CF88', stroke: '#0F172A', strokeOpacity: 0.12, scale: 0.64 },
   { out: 'Global.png',  src: 'src/fa-globe.svg',          from: '#5B7CFA', to: '#3154C9', scale: 0.62 },
+  { out: 'SelfHosted.png', src: 'src/self-hosted.svg',    from: '#20998D', to: '#12665D', scale: 0.66 },
   { out: 'Final.png',   src: 'src/fa-shield-halved.svg',  from: '#8B6CF7', to: '#5B3FBF', scale: 0.62 },
 ];
 const flags = [

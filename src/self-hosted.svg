@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Original three-bay rack glyph for the self-hosted policy groups. -->
+  <g fill-rule="evenodd">
+    <path d="M20 10h88a12 12 0 0 1 12 12v6a12 12 0 0 1-12 12H20A12 12 0 0 1 8 28v-6a12 12 0 0 1 12-12Z
+      M28 20a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z M69 21h32a4 4 0 1 1 0 8H69a4 4 0 1 1 0-8Z"/>
+    <path d="M20 49h88a12 12 0 0 1 12 12v6a12 12 0 0 1-12 12H20A12 12 0 0 1 8 67v-6a12 12 0 0 1 12-12Z
+      M28 59a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z M69 60h32a4 4 0 1 1 0 8H69a4 4 0 1 1 0-8Z"/>
+    <path d="M20 88h88a12 12 0 0 1 12 12v6a12 12 0 0 1-12 12H20a12 12 0 0 1-12-12v-6a12 12 0 0 1 12-12Z
+      M28 98a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z M69 99h32a4 4 0 1 1 0 8H69a4 4 0 1 1 0-8Z"/>
+  </g>
+</svg>
