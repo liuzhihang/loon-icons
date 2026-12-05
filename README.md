@@ -12,6 +12,7 @@ loon-icons/
 ├── src/              # SVG 素材（simple-icons 品牌 / flag-icons 国旗 / FontAwesome 补位）
 └── icons/            # 生成的 512×512 PNG（Loon 直接引用）
     ├── ChatGPT.png   # AI 组
+    ├── Google.png    # Google 组
     ├── GitHub.png    # GitHub 组
     ├── X.png         # Twitter(X) 组
     ├── Reddit.png    # Reddit 组
@@ -66,6 +67,7 @@ GitHub raw 有 CDN 缓存，替换图片后最长约 5 分钟生效；Loon 内�
 ## 当前素材来源
 
 - ChatGPT：OpenAI Developers 官方 `OpenAI-black-monoblossom.svg`
+- Google：[Google Identity 官方渐变 G 图标](https://developers.google.com/static/identity/images/g-logo.png)，保留原色
 - 微信开发者平台：官方 `logo-D-q7Vjvq.svg`（`#46CF88`，来源文件 SHA-256 `cdc2b9dce3f8419cfe80da3d53b877d60fc0a2b016eeaf1875688cd588673744`）
 - 其他品牌：simple-icons（github、x、reddit、telegram、youtube）
 - 功能：FontAwesome Free（globe→Global、shield-halved→Final）
